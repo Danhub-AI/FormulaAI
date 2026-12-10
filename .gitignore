@@ -1,0 +1,42 @@
+# Local Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Local datasets; keep the directory itself in Git
+/data/*
+!/data/.gitkeep
+*.csv
+*.parquet
+*.feather
+*.sqlite
+*.db
+
+# Generated model files and outputs
+*.pkl
+*.pickle
+*.joblib
+/outputs/
+*.log
+
+# Credentials and machine-specific settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+.codex/
+.agents/
+.idea/
+.vscode/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+Desktop.ini
+~$*
