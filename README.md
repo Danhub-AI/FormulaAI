@@ -8,7 +8,6 @@ The project is at the setup stage. The CSV filename/header checker works; data a
 
 ## Structure
 
-The repository is the `git/` folder inside your local `Formula AI` folder. Run the commands below **inside `git/`**. Reports, the action plan, the contract, course materials and the cover image stay in the parent folder, outside the repository.
 
 | Location | What goes here |
 | --- | --- |
@@ -21,7 +20,7 @@ Start analysis in a notebook such as `notebooks/01_exploration.ipynb`. Move reus
 
 ## Setup
 
-Use **Python 3.13**, with **3.13.7** as the local reference version verified on 2026-12-11. Python is installed separately; `requirements.txt` installs the project libraries. Open a terminal in this `git/` folder.
+Use **Python 3.13**, with **3.13.7** as the local reference version verified on 2026-12-11. Python is installed separately; `requirements.txt` installs the project libraries. Open a terminal in this root folder.
 
 macOS / Linux:
 
