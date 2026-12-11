@@ -1,10 +1,14 @@
+# Target interpreter: Python 3.13.7 (installed separately, not by pip).
+# Direct dependencies pinned to stable releases checked on 2026-12-11.
+# These pins do not lock transitive dependencies.
+
 # Core analysis and modelling
-numpy>=1.26,<3
-pandas>=2.2,<4
-scikit-learn>=1.5,<2
-matplotlib>=3.9,<4
-seaborn>=0.13,<1
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.10.0
+matplotlib==3.11.2
+seaborn==0.13.2
 
 # Notebook environment
-jupyterlab>=4,<5
-ipykernel>=6,<8
+jupyterlab==4.6.7
+ipykernel==7.4.0
