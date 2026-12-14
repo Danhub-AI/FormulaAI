@@ -12,3 +12,6 @@ seaborn==0.13.2
 # Notebook environment
 jupyterlab==4.6.7
 ipykernel==7.4.0
+
+# Tyre, track status and weather data from 2018
+fastf1==3.10.0
