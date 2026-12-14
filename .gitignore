@@ -7,15 +7,6 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 
-# Local datasets; keep the directory itself in Git
-/data/*
-!/data/.gitkeep
-*.csv
-*.parquet
-*.feather
-*.sqlite
-*.db
-
 # Generated model files and outputs
 *.pkl
 *.pickle
@@ -40,3 +31,5 @@ __pycache__/
 Thumbs.db
 Desktop.ini
 ~$*
+*.ff1pkl
+*.sqlite
